@@ -1,6 +1,8 @@
-# Hi, I'm Isaac 👋
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="IsaacDevX — AI Engineering and AI Security">
+</p>                                                                                                                                                                              # Hi, I'm Isaac 👋
 
-**Computer Science Student | AI Engineering | AI Security**
+Computer Science Student | AI Engineering | AI Security
 
 I'm a Computer Science student building my expertise at the intersection of **AI Engineering and AI Security**.
 
@@ -8,16 +10,16 @@ My journey started with cybersecurity, where I developed an interest in understa
 
 I'm particularly interested in how modern AI systems, especially LLM-powered applications and autonomous agents, are designed, developed, tested, and secured.
 
-## Areas of Focus
+ Areas of Focus
 
-**AI Engineering**
+## AI Engineering
 - LLM-powered applications
 - Retrieval-Augmented Generation (RAG)
 - AI agents and automation
 - Agent architecture and workflows
 - Building practical AI solutions
 
-**AI Security**
+## AI Security
 - LLM red teaming
 - Prompt injection and jailbreak vulnerabilities
 - AI agent security
@@ -26,9 +28,9 @@ I'm particularly interested in how modern AI systems, especially LLM-powered app
 
 ## Selected Projects
 
-- **[NaijaPolicy AI Agent](https://github.com/IsaacDevX/ITU-AI-Readiness-Solo)** — A RAG-based AI assistant developed for the ITU AI for Good Hackathon. Recognised among the top 16% of participants globally.
-- **[SecureOps Agent](https://github.com/IsaacDevX/secureops-agent)** — An autonomous, safety-gated security operations agent incorporating human-in-the-loop controls.
-- **[Secure Browser Prompt Injection Scanner](https://github.com/IsaacDevX/securebrowser-prompt-injection_scanner)** — An experimental tool exploring the detection of prompt injection attacks in web content.
+- [NaijaPolicy AI Agent](https://github.com/IsaacDevX/ITU-AI-Readiness-Solo)** — A RAG-based AI assistant developed for the ITU AI for Good Hackathon. Recognised among the top 16% of participants globally.
+- [SecureOps Agent](https://github.com/IsaacDevX/secureops-agent)** — An autonomous, safety-gated security operations agent incorporating human-in-the-loop controls.
+- [Secure Browser Prompt Injection Scanner](https://github.com/IsaacDevX/securebrowser-prompt-injection_scanner)** — An experimental tool exploring the detection of prompt injection attacks in web content.
 
 ## Technologies & Tools
 
